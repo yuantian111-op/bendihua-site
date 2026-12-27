@@ -1,0 +1,2 @@
+# SPA fallback：HashRouter 的路由全在 # 之后，这里为直接访问的子路径提供兜底。
+/*    /index.html   200
